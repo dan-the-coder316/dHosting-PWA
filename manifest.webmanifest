@@ -1,9 +1,9 @@
 {
   "id": "/#home",
-  "name": "dHosting",
+  "name": "dHosting Customer Portal",
   "short_name": "dHosting",
   "description": "Manage your dHosting Minecraft servers, requests and billing.",
-  "start_url": "/#home",
+  "start_url": "/customer.html",
   "scope": "/",
   "display": "standalone",
   "background_color": "#101827",
